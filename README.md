@@ -3,7 +3,7 @@
 
 <a href="https://eddyzow.net/"><img src="out/hero.svg" width="100%" alt="Eddy Zhao. Astrophysics &#38; Computer Science at UC Berkeley."></a>
 
-<img src="out/sky.svg" width="100%" alt="5,299 contributions in the past year. Current streak 11 days, longest 19, 194 active days.">
+<img src="out/sky.svg" width="100%" alt="5,300 contributions in the past year. Current streak 12 days, longest 19, 195 active days.">
 
 <img src="out/projects.svg" width="100%" alt="Projects">
 
