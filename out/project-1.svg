@@ -26,7 +26,7 @@
 <text class="serif" x="24" y="240" font-size="27" letter-spacing="-.5" fill="#f3f0ff">BART Simulator</text>
 <text class="sans" font-size="13.5" fill="#cdc9ee"><tspan x="24" y="268">Realistic 3D simulator of the San Francisco Bay Area&#39;s</tspan><tspan x="24" y="288">premier public transit network. Drive trains from the</tspan><tspan x="24" y="308">legacy fleet or the Fleet of the Future across 20+…</tspan></text>
 <text class="mono" x="24" y="336.7" font-size="10.5" fill="#9894c4">Three.js · WebGL · Web Audio</text>
-<rect x="231.7" y="321" width="156.3" height="24" rx="12" fill="rgba(255,180,94,0.12)" stroke="rgba(255,180,94,0.45)"/>
-<text class="mono" x="243.7" y="336.7" font-size="10.5" fill="#ffb45e">eddyzow.net/bartsim ↗</text>
+<rect x="244.3" y="321" width="143.7" height="24" rx="12" fill="rgba(255,180,94,0.12)" stroke="rgba(255,180,94,0.45)"/>
+<text class="mono" x="256.3" y="336.7" font-size="10.5" fill="#ffb45e">bartsimulator.com…</text>
 <rect x="4.5" y="4.5" width="403" height="361" rx="15.5" stroke="rgba(190,188,255,0.22)"/>
 </svg>

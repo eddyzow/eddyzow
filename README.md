@@ -3,11 +3,11 @@
 
 <a href="https://eddyzow.net/"><img src="out/hero.svg" width="100%" alt="Eddy Zhao. Astrophysics &#38; Computer Science at UC Berkeley."></a>
 
-<img src="out/sky.svg" width="100%" alt="5,320 contributions in the past year. Current streak 15 days, longest 19, 197 active days.">
+<img src="out/sky.svg" width="100%" alt="5,327 contributions in the past year. Current streak 15 days, longest 19, 197 active days.">
 
 <img src="out/projects.svg" width="100%" alt="Projects">
 
-<a href="https://eddyzow.net/bartsim/"><img src="out/project-1.svg" width="49%" alt="BART Simulator: Realistic 3D simulator of the San Francisco Bay Area&#39;s premier public transit network. Drive trains from the legacy fleet or the Fleet of the Future across 20+ stations spanning 30+ miles. Built from real-world map and elevation data."></a> <a href="https://devpost.com/software/kite-od2vmu"><img src="out/project-2.svg" width="49%" alt="Kite: A drone guide dog for blind walkers. It flies with you and warns you about obstacles before you reach them."></a>
+<a href="https://bartsimulator.com/"><img src="out/project-1.svg" width="49%" alt="BART Simulator: Realistic 3D simulator of the San Francisco Bay Area&#39;s premier public transit network. Drive trains from the legacy fleet or the Fleet of the Future across 20+ stations spanning 30+ miles. Built from real-world map and elevation data."></a> <a href="https://devpost.com/software/kite-od2vmu"><img src="out/project-2.svg" width="49%" alt="Kite: A drone guide dog for blind walkers. It flies with you and warns you about obstacles before you reach them."></a>
 
 <a href="https://tryplatypus.pages.dev/"><img src="out/project-3.svg" width="49%" alt="Platypus: Makes phone-only businesses bookable by AI agents. One disclosed AI call books a real job mid-call and asks the owner to take texts; after that, every agent books the shop by text and the owner replies with a simple “yes”."></a> <a href="https://eddyzow.net/rips/"><img src="out/project-4.svg" width="49%" alt="FreeRips: Pokémon pack ripping simulator. Slice the foil on a 3D booster, watch the rarity roulette spin, and reveal a graded card at its real market value. 14 packs, 6,400 real cards, published odds, and free play coins only."></a>
 
